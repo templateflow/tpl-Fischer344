@@ -31,12 +31,10 @@
 383314ed-9b48-44c5-8dd6-61d85e8130f8 root@8b2c9c0b38de:/github/workspace/templateflow timestamp=1639524942.796936s
 387937b4-234a-4182-b026-3f24aa44cbe6 root@c21b2335a067:/github/workspace/templateflow timestamp=1641327629.556276s
 3b7cd122-ab37-4854-a006-98876bf8fe7a root@44da050e86bd:/github/workspace/templateflow timestamp=1641324813.094984s
-3ebc051c-10da-4a5c-a10d-aea1484da6c1 chris@knuth:~/tmp/templateflow/tpl-Fischer344 timestamp=1762970464s
 417daef7-d04b-4576-96f1-38b4bd09a3fb runner@fv-az50:~/work/tpl-MNI152NLin6Asym/tpl-MNI152NLin6Asym/templateflow timestamp=1587665491.803561s
 4268a506-8f97-4f1b-967c-6367cd32bd24 runner@fv-az177-346:~/work/tpl-fsaverage/tpl-fsaverage/templateflow timestamp=1630012546.987345s
 47e584a0-41f5-4a69-a2d8-103ee11eeb5d root@0b3ae572ff90:/github/workspace/templateflow timestamp=1641283569.323014s
 4836ae96-5051-47ef-b400-1875c4603170 runner@fv-az167-7:~/work/tpl-MNI152NLin2009cSym/tpl-MNI152NLin2009cSym/templateflow timestamp=1630012462.723388s
-495c4362-e039-468a-9c2c-c12b4f06786a oesteban@oscars-MacBook-Pro.local:~/tmp/templateflow/tpl-Fischer344 timestamp=1629966401.011097s
 4afacc7c-69ce-4839-861b-cc31febb7d2d root@ea8523b2f553:/github/workspace/templateflow timestamp=1639295985.812102s
 4d2934ae-2f14-487a-b080-70cafcebb8f6 rastko@Rastkos-MacBook-Pro.local:~/Downloads/tpl-MNI152Lin timestamp=1544880035.041197s
 5051dd1f-b5e4-47e2-89e4-989c070aa543 git@82709b2ed170:/data/repos/templateflow/tpl-oasis30ants.git timestamp=1630071169.723082204s
@@ -65,7 +63,6 @@
 70d2c603-5115-4cdb-bf5a-dcc199632304 oesteban@dendrite:~/datalad/templateflow/tpl-MNI152Lin timestamp=1629991826.321971s
 746998d3-1190-4504-bc32-e083fd7539b0 root@2fac8fd882e1:/github/workspace/templateflow timestamp=1641295950.793863s
 74c262a5-9207-42b9-9ce5-a3c3d724023f runner@fv-az133-408:~/work/tpl-MNIPediatricAsym/tpl-MNIPediatricAsym/templateflow timestamp=1630012479.399555s
-751412dc-5ec0-41b8-9572-8ec306222fc3 oesteban@dendrite:~/templateflow/tpl-Fischer344 timestamp=1641373120.603895s
 75748708-8cf9-40b1-87af-ab833bdaaf9c runner@fv-az66:~/work/tpl-WHS/tpl-WHS/templateflow timestamp=1589308790.138438s
 76742e08-c33e-4cab-afa1-4d362a45ac41 root@b59e80a8a23f:/github/workspace/templateflow timestamp=1641325102.683126s
 771d211e-1edd-43ff-9001-b13b6423dee1 runner@fv-az209-420:~/work/tpl-WHS/tpl-WHS/templateflow timestamp=1630012541.755371s
@@ -95,7 +92,6 @@
 a05f8a6d-23d9-4c67-a639-d618847fabba oesteban@dendrite:~/templateflow/tpl-OASIS30ANTs timestamp=1641373146.683956s
 a0e1570b-e320-4ff2-8f54-3a5c1ddc786d runner@fv-az33:~/work/tpl-NKI/tpl-NKI/templateflow timestamp=1587665413.75102s
 a398f362-58e1-4363-b545-71cc7b7d8b2e oesteban@dendrite:~/tmp/templateflow timestamp=1607453204.603954s
-a3b2c0c8-f355-4b90-9eb1-5705f4556a1b oesteban@oscars-MacBook-Pro.local:~/tmp/templateflow/tpl-Fischer344 timestamp=1630075223.300455s
 a5026554-8aac-4a48-a62d-caf75dc6c7d0 root@f65650def686:/github/workspace/templateflow timestamp=1630446758.626349s
 a5534d8b-0e16-4854-827d-bfff0d447cc5 oesteban@dendrite:~/datalad/templateflow/tpl-OASIS30ANTs timestamp=1629991842.446295s
 a658fd9a-f9ae-4a84-86d4-53b95013529a oesteban@oscars-MacBook-Pro.local:~/datalad/templateflow/tpl-OASIS30ANTs timestamp=1630446321.469079s
@@ -120,6 +116,7 @@ d5bf966a-72bb-4b68-8d59-c0abbcf26c56 MRI-Derived Neuroanatomical Atlas of the Fi
 d8077409-4c71-4e4e-8d62-fb570cd94883 root@81e7bd358537:/github/workspace/templateflow timestamp=1630512648.969698s
 d8301b39-8069-4eb0-b75b-cf7c59a0b185 root@59a3eda4fbe0:/github/workspace/templateflow timestamp=1641325383.914402s
 d8dd3fbf-8101-48ce-8d6c-22c0a08063e0 runner@fv-az33:~/work/tpl-OASIS30ANTs/tpl-OASIS30ANTs/templateflow timestamp=1587665405.102025s
+df2ef755-f74c-4634-8371-058001940d59 oesteban@hos65851:~/tmp/templateflow/tpl-Fischer344 timestamp=1690378390.270072s
 df86e714-e449-4381-91e2-d56e73ee9f31 root@330968f053bb:/github/workspace/templateflow timestamp=1641325146.709215s
 e186beda-44ed-42e6-9ad7-f0deffb55386 oesteban@dendrite:~/templateflow timestamp=1636834041.377836s
 e27f4766-4e99-4f42-8dc2-83a68a797d7a oesteban@dendrite:~/datalad/templateflow/tpl-MNI152Lin timestamp=1583952096.07555s
