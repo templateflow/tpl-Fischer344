@@ -1,0 +1,117 @@
+index	name	abbreviation	hemisphere	matter_type	region
+2	Corpus Callosum/External Capsule	cc	n/a	W	Fibre Tract
+3	Lateral Ventricle	LV	n/a	V	Ventricular
+4	Third Ventricle	3V	n/a	V	Ventricular
+5	Aqueduct	Aq	n/a	V	Ventricular
+6	Fourth Ventricle	4V	n/a	V	Ventricular
+7	Cerebellar White Matter/Arbor Vitae of Cerebellum	arb	n/a	W	Cerebellar
+8	Anterior Part of Anterior Commissure	ant. ac	L	W	Fibre Tract
+9	Anterior Part of Anterior Commissure	ant. ac	R	W	Fibre Tract
+10	Posterior Part of Anterior Commissure	pos. ac	L	W	Fibre Tract
+12	Posterior Part of Anterior Commissure	pos. ac	R	W	Fibre Tract
+14	Cingulum	cg	L	W	Fibre Tract
+15	Cingulum	cg	R	W	Fibre Tract
+16	Paraflocculus	Pfl	L	G	Cerebellar
+17	Paraflocculus	Pfl	R	G	Cerebellar
+20	Cerebellar Lobule 1/2	lobule 1/2	n/a	G	Cerebellar
+21	Cerebellar Lobule 3	lobule 3	n/a	G	Cerebellar
+25	Cerebellar Lobule 4/5	lobule 4/5	n/a	G	Cerebellar
+26	Cerebellar Lobule 6	lobule 6	n/a	G	Cerebellar
+27	Cerebellar Lobule 7	lobule 7	n/a	G	Cerebellar
+28	Cerebellar Lobule 8	lobule 8	n/a	G	Cerebellar
+29	Cerebellar Lobule 9	lobule 9	n/a	G	Cerebellar
+31	Cerebellar Lobule 10	lobule 10	n/a	G	Cerebellar
+33	Simple Lobule	Sim	L	G	Cerebellar
+34	Simple Lobule	Sim	R	G	Cerebellar
+37	Crus 2 Ansiform Lobule	Crus2	L	G	Cerebellar
+38	Crus 2 Ansiform Lobule	Crus2	R	G	Cerebellar
+39	Crus 1 Ansiform Lobule	Crus1	L	G	Cerebellar
+40	Crus 1 Ansiform Lobule	Crus1	R	G	Cerebellar
+41	Olfactory Nuclei	OB	L	G	Olfactory
+43	Intrabulbar Part of Anterior Commissure	int. ac.	L	W	Olfactory
+44	Intrabulbar Part of Anterior Commissure	int. ac.	R	W	Olfactory
+45	Internal Capsule	ic	L	W	Fibre Tract
+46	Internal Capsule	ic	R	W	Fibre Tract
+47	Nucleus Accumbens	NAc	L	G	Forebrain
+48	Nucleus Accumbens	NAc	R	G	Forebrain
+50	Caudoputamen	CPu	L	G	Forebrain
+51	Caudoputamen	CPu	R	G	Forebrain
+54	Optic Chiasm	och	n/a	W	Midbrain
+55	Optic Tract	opt	L	W	Fibre Tract
+56	Optic Tract	opt	R	W	Fibre Tract
+57	Stria Terminalis	st	L	W	Fibre Tract
+58	Stria Terminalis	st	R	W	Fibre Tract
+70	Mammillothalamic Tract	mt	L	W	Midbrain
+71	Mammillothalamic Tract	mt	R	W	Midbrain
+72	Fornix	f	L	W	Fibre Tract
+73	Fornix	f	R	W	Fibre Tract
+74	Fasciculus Retroflexus	fr	L	W	Fibre Tract
+75	Fasciculus Retroflexus	fr	R	W	Fibre Tract
+78	Bed Nucleus of the Stria Terminalis	BN st	L	G	Forebrain
+79	Bed Nucleus of the Stria Terminalis	BN st	R	G	Forebrain
+80	Globus Pallidus	GP	L	G	Forebrain
+81	Globus Pallidus	GP	R	G	Forebrain
+83	Fimbria	fi	L	W	Hippocampal
+84	Fimbria	fi	R	W	Hippocampal
+85	Subfornical Organ	SFO	n/a	G	Midbrain
+90	Median Preoptic Nucleus	MnPO	n/a	G	Forebrain
+91	Stria Medullaris of the Thalamus	sm	L	W	Midbrain
+92	Stria Medullaris of the Thalamus	sm	R	W	Midbrain
+95	Cortex	cor	L	G	Cortical
+96	Cortex	cor	R	G	Cortical
+109	Lateral Olfactory Tract	lo	L	W	Olfactory
+110	Lateral Olfactory Tract	lo	R	W	Olfactory
+147	Entopeduncular Nucleus	EP	L	G	Midbrain
+148	Entopeduncular Nucleus	EP	R	G	Midbrain
+151	External Medullary Lamina	eml	L	W	Fibre Tract
+152	External Medullary Lamina	eml	R	W	Fibre Tract
+156	Thalamus	Th	L	G	Midbrain
+157	Periaqueductal Grey	PAG	n/a	G	Midbrain
+158	Trochlear Nerve	4n	L	W	Nerve
+159	Trochlear Nerve	4n	R	W	Nerve
+160	Posterior Commissure	pc	n/a	W	Fibre Tract
+161	Commissure of the Superior Colliculus	csc	n/a	W	Midbrain
+170	Superior Colliculus	SC	L	G	Midbrain
+171	Superior Colliculus	SC	R	G	Midbrain
+172	Inferior Colliculus	IC	L	G	Midbrain
+173	Inferior Colliculus	IC	R	G	Midbrain
+174	Commissure of the Inferior Colliculus	cic	n/a	W	Midbrain
+176	Flocculus	fl	L	G	Cerebellar
+177	Flocculus	fl	R	G	Cerebellar
+189	Hindbrain	hind	n/a	G	Hindbrain
+190	Paramedian Lobule	PM	L	G	Cerebellar
+192	Paramedian Lobule	PM	R	G	Cerebellar
+193	Fastigial Nucleus	Fs	L	G	Cerebellar
+194	Fastigial Nucleus	Fs	R	G	Cerebellar
+195	Interposed Nucleus	is	L	G	Cerebellar
+196	Interposed Nucleus	is	R	G	Cerebellar
+197	Dentate Nucleus	dent	L	G	Cerebellar
+198	Dentate Nucleus	dent	R	G	Cerebellar
+199	Copula	cop	L	G	Cerebellar
+201	Copula	cop	R	G	Cerebellar
+202	Cochlear Nucleus	coch	L	G	Hindbrain
+203	Cochlear Nucleus	coch	R	G	Hindbrain
+207	Pons	Pn	n/a	G	Midbrain
+208	Midbrain	mid	n/a	G	Midbrain
+210	Hypothalamus	hyp	L	G	Midbrain
+211	Hypothalamus	hyp	R	G	Midbrain
+216	Hippocampal CA Subfields	CA1	L	G	Hippocampal Formation
+217	Hippocampal CA Subfields	CA1	R	G	Hippocampal Formation
+218	Superior Thalamic Radiation	str	L	W	Fibre Tract
+219	Superior Thalamic Radiation	str	R	W	Fibre Tract
+223	Substantia Nigra	SNR	L	G	Hippocampal
+224	Substantia Nigra	SNR	R	G	Hippocampal
+225	Cerebral Peduncle	cp	L	W	Hindbrain
+226	Cerebral Peduncle	cp	R	W	Hindbrain
+227	Medial Septum	MS	L	G	Forebrain
+228	Medial Septum	MS	R	G	Forebrain
+229	Lateral Septum	LSC	L	G	Forebrain
+230	Lateral Septum	LSC	R	G	Forebrain
+231	Dentate Gyrus	DG	L	G	Hippocampal Formation
+232	Dentate Gyrus	DG	R	G	Hippocampal Formation
+241	Ventral Pallidum	vp	L	G	Forebrain
+242	Thalamus	Th	R	G	Midbrain
+243	Basal Forebrain	bas	n/a	G	Forebrain
+245	Ventral Pallidum	vp	R	G	Forebrain
+246	Mammillary bodies	MB	n/a	G	Midbrain
+248	Olfactory Nuclei	OB	R	G	Olfactory
