@@ -1,3 +1,17 @@
+2.0.0 2026-12-09
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 12 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: Authors as "Family I"; res blocks follow the file names
+    and the image headers; BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License CC-BY-4.0 (was 'CC-by-nc-sa-4.0 International'); LICENSE holds
+    the text of CC-BY-4.0.
+  - Atlases: tpl-Fischer344_atlases.tsv describes the atlases (each row generates its
+    atlas-<label>_description.json).
+  - template_description.json: ReferencesAndLinks corrected.
+  - New files: LICENSE, README.md, docs/atlases/Goerzen2020.md,
+    tpl-Fischer344_atlas-Goerzen2020_dseg.json, tpl-Fischer344_desc-tissues_dseg.tsv.
+
 ## Wed Dec  9 00:00:00 2026 - images from the authors' files; atlas table
 The T2w and the hemisphere masks are written again from the authors' files of
 Fischer344_nii_v4.zip (https://doi.org/10.5281/zenodo.3900544):

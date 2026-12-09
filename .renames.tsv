@@ -1,7 +1,7 @@
 old_path	new_path
 tpl-Fischer344_T2w.nii.gz	tpl-Fischer344_res-1_T2w.nii.gz
 tpl-Fischer344_atlas-v4_dseg.nii.gz	tpl-Fischer344_atlas-Goerzen2020_res-1_dseg.nii.gz
-tpl-Fischer344_atlas-v4_dseg.tsv	tpl-Fischer344_atlas-Goerzen2020_dseg.tsv
+tpl-Fischer344_atlas-v4_dseg.tsv	n/a
 tpl-Fischer344_desc-BrainCerebellumExtraction_mask.nii.gz	tpl-Fischer344_res-1_desc-BrainCerebellumExtraction_mask.nii.gz
 tpl-Fischer344_desc-brain_mask.nii.gz	tpl-Fischer344_res-1_desc-brain_mask.nii.gz
 tpl-Fischer344_dseg.nii.gz	tpl-Fischer344_res-1_desc-tissues_dseg.nii.gz
