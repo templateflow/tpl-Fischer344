@@ -1,0 +1,20 @@
+{
+  "hemisphere": {
+    "Description": "The hemisphere of the label (n/a when both hemispheres share it).",
+    "Levels": {
+      "L": "left",
+      "R": "right"
+    }
+  },
+  "matter_type": {
+    "Description": "The tissue of the structure, as the atlas table gives it.",
+    "Levels": {
+      "G": "gray matter",
+      "W": "white matter",
+      "V": "ventricular"
+    }
+  },
+  "region": {
+    "Description": "The division of the brain the structure belongs to."
+  }
+}
