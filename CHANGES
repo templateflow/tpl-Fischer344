@@ -11,6 +11,10 @@
   - template_description.json: ReferencesAndLinks corrected.
   - New files: LICENSE, README.md, docs/atlases/Goerzen2020.md,
     tpl-Fischer344_atlas-Goerzen2020_dseg.json, tpl-Fischer344_desc-tissues_dseg.tsv.
+  - tpl-Fischer344_atlas-Goerzen2020_res-1_dseg.nii.gz and
+    tpl-Fischer344_res-1_desc-tissues_dseg.nii.gz: stored as int16 without scaling instead
+    of uint8, as TemplateFlow 2.0 stores every segmentation (scripts/set_storage.py); the
+    labels are the same. README.md and docs/atlases/Goerzen2020.md say so.
 
 ## Wed Dec  9 00:00:00 2026 - images from the authors' files; atlas table
 The T2w and the hemisphere masks are written again from the authors' files of
