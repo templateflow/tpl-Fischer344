@@ -48,7 +48,8 @@ labels themselves, such as a second delineation.
 ## Files
 
 - `tpl-Fischer344_atlas-Goerzen2020_res-1_dseg.nii.gz`: the labels, on the template's grid
-  (0.06 mm), the array of the authors' `Fischer344_template_labels.nii` stored as uint8.
+  (0.06 mm), the array of the authors' `Fischer344_template_labels.nii` stored as int16
+  without scaling.
 - `tpl-Fischer344_atlas-Goerzen2020_dseg.tsv`: one row per label, from the sheet "labels" of the
   authors' `Fischer344_Label_Hierarchy.xlsx`, since TemplateFlow 2.0 in the BIDS columns `index`,
   `name` and `abbreviation` and three more, which `tpl-Fischer344_atlas-Goerzen2020_dseg.json`

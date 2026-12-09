@@ -84,7 +84,8 @@ share (`scripts/fix_hemi_masks.py`). The copies of July 2020 had been reoriented
 of the authors' files, which swaps the first and third axes, so they lay off the brain; now they
 split the brain mask at its midline and cover 99.5% of it. Every image now carries NIfTI sform and
 qform codes 5 (template) instead of 4 (MNI152) (`scripts/set_xform_codes.py`); the other images keep
-their data.
+their data. The atlas and the tissue classification keep their labels, stored as int16 without
+scaling instead of uint8 (`scripts/set_storage.py`).
 
 `res-1_desc-tissues_dseg` is the authors' tissue classification, nonzero exactly in the brain mask,
 where the four probability maps sum to 1. No source states the meaning of its labels: its table
