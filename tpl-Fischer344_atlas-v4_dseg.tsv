@@ -45,7 +45,7 @@ Left Label Value	Right Label Value	abbreviation	structure	Matter Type {Gray,Whit
 157	157	PAG	Periaqueductal Grey	G	Midbrain
 158	159	4n	Trochlear Nerve 	W	Nerve
 160	160	pc	Posterior Commissure	W	Fibre Tract
-161	161	csc	Commissure of the Superior Collicuus	W	Midbrain
+161	161	csc	Commissure of the Superior Colliculus	W	Midbrain
 170	171	SC	Superior Colliculus	G	Midbrain
 172	173	IC	Inferior Colliculus	G	Midbrain
 174	174	cic	Commissure of the Inferior Colliculus	W	Midbrain
@@ -63,7 +63,7 @@ Left Label Value	Right Label Value	abbreviation	structure	Matter Type {Gray,Whit
 216	217	CA1	Hippocampal CA Subfields	G	Hippocampal Formation
 218	219	str	Superior Thalamic Radiation	W	Fibre Tract
 223	224	SNR	Substantia Nigra	G	Hippocampal
-225	226	Cpu	Cerebral Peduncle	W	Hindbrain
+225	226	cp	Cerebral Peduncle	W	Hindbrain
 227	228	MS	Medial Septum	G	Forebrain
 229	230	LSC	Lateral Septum	G	Forebrain
 231	232	DG	Dentate Gyrus	G	Hippocampal Formation
