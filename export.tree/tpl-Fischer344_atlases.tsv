@@ -1,0 +1,2 @@
+atlas_id	name	license	description	authors	curators	references_and_links	readme
+atlas-Goerzen2020	MRI-derived neuroanatomical atlas of the Fischer 344 rat brain	CC-BY-4.0	A high-resolution 3D MRI atlas of the adult Fischer 344 rat brain, with 71 manually delineated structures and substructures (Goerzen et al., 2020).	["Goerzen D", "Fowler C", "Devenyi GA", "Germann J", "Madularu D", "Chakravarty MM", "Near J"]	["MacNicol E", "Esteban O"]	["https://doi.org/10.1038/s41598-020-63965-x", "https://doi.org/10.5281/zenodo.3900544"]	docs/atlases/Goerzen2020.md
